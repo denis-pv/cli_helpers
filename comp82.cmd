@@ -1,0 +1,9 @@
+@echo off
+set "FQBN=esp8266:esp8266:d1_mini"
+set "CHIP=esp8266"
+set "BUILD_DIR=build_8266"
+set "BOOT_ADDR=0x0"
+set "APP_ADDR=0x0"
+set "HAS_PARTITIONS=0"
+set "DEFAULT_PORT=COM3"
+call "%~dp0comp.cmd"

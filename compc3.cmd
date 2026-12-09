@@ -1,0 +1,10 @@
+@echo off
+set "FQBN=esp32:esp32:esp32c3:CDCOnBoot=cdc"
+set "CHIP=esp32c3"
+set "BUILD_DIR=build_C3"
+set "BOOT_ADDR=0x0"
+set "PART_ADDR=0x8000"
+set "APP_ADDR=0x10000"
+set "HAS_PARTITIONS=1"
+set "DEFAULT_PORT=COM3"
+call "%~dp0comp.cmd"
